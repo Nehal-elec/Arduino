@@ -25,3 +25,13 @@ Applications
 Basic digital input and output
 Learning Arduino programming
 Electronic circuit interfacing
+
+Project Demonstration
+
+Watch the working demonstration of the Push Button LED project:
+
+Click here to watch the project video
+
+Project Output
+
+The LED turns ON when the push button is pressed and turns OFF when the button is released.
