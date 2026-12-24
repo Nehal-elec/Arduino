@@ -27,7 +27,7 @@ Code
 
 Demo Video
 
-"Watch LED Blinker Demonstration" (PASTE_VIDEO_LINK_HERE)
+"Watch LED Blinker Demonstration" (https://youtu.be/yVESuaRYYgY)
 
 Learning Outcomes
 
