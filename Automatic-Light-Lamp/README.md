@@ -1,17 +1,18 @@
 💡 Automatic Light Lamp Using Arduino
-📌 Project Overview
 
-This project is an Automatic Light Lamp built using an Arduino and a light sensor (LDR). The system automatically turns an LED lamp ON or OFF depending on the surrounding light intensity.
+An Arduino-based automatic lighting system using an LDR sensor to detect ambient light and automatically control an LED.
 
-When the environment becomes dark, the lamp automatically turns ON. When sufficient light is detected, the lamp turns OFF.
+🎥 Project Demonstration
 
-This project demonstrates the use of analog sensors, digital output control, and basic automation using Arduino.
+""Watch Project Demo" (https://img.youtube.com/vi/2yMya3pAJ84/0.jpg)" (https://www.youtube.com/watch?v=2yMya3pAJ84)
 
-🎥 Project Demo
+▶️ "Watch Full Project Demonstration" (https://www.youtube.com/watch?v=2yMya3pAJ84)
 
-Watch the working demonstration of the project:
+---
 
-Video Link: https://youtu.be/2yMya3pAJ84
+🛠️ Components Required
+
+Continue with the rest of your README here.
 
 🛠️ Components Required
 Arduino Uno (or compatible Arduino board)
