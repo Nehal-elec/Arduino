@@ -7,10 +7,6 @@ An Arduino-based automatic lighting system using an LDR sensor to detect ambient
 ▶️ "Watch Full Project Demonstration" (https://youtube.com/shorts/zj3Fc-3_5xo)
 
 🛠️ Components Required
-
-Continue with the rest of your README here.
-
-🛠️ Components Required
 Arduino Uno (or compatible Arduino board)
 LDR (Light Dependent Resistor)
 LED / Lamp
