@@ -29,7 +29,7 @@ The Arduino source code is available in this repository.
 
 🎥 Project Demonstration
 
-A demonstration video showing the working of the Arduino Traffic Light Controller is included in this repository.
+Youtube Link: https://youtube.com/shorts/FwkOd9lN11s
 
 🎯 Applications
 Understanding basic traffic signal automation.
