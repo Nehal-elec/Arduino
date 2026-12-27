@@ -4,9 +4,7 @@ An Arduino-based automatic lighting system using an LDR sensor to detect ambient
 
 🎥 Project Demonstration
 
-▶️ "Watch Full Project Demonstration" (https://www.youtube.com/watch?v=2yMya3pAJ84)
-
----](https://youtube.com/shorts/zj3Fc-3_5xo)
+▶️ "Watch Full Project Demonstration" (https://youtube.com/shorts/zj3Fc-3_5xo)
 
 🛠️ Components Required
 
